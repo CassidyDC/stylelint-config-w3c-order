@@ -9,7 +9,7 @@
 
 [![npm](https://img.shields.io/npm/v/@cassidydc/stylelint-config-w3c-order)](https://www.npmjs.com/package/@cassidydc/stylelint-config-w3c-order)
 
-This package formats your CSS properties by the official W3C CSS specs modules. Giving your stylesheets a consistence order using modern and logical groupings.
+This package formats your CSS properties by the official W3C CSS specs modules, giving your stylesheets a consistent order using modern and logical groupings.
 
 ## Usage
 
@@ -23,7 +23,7 @@ This package formats your CSS properties by the official W3C CSS specs modules. 
 
 ## Issues
 
-If you come across any issues, please report them on [GitHub](https://github.com/jacobcassidy/stylelint-config-w3c-order/issues).
+If you come across any issues, please report them on [GitHub](https://github.com/CassidyDC/stylelint-config-w3c-order/issues).
 
 ---
 
