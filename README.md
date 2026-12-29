@@ -24,3 +24,7 @@ This package formats your CSS properties by the official W3C CSS specs modules. 
 ## Issues
 
 If you come across any issues, please report them on [GitHub](https://github.com/jacobcassidy/stylelint-config-w3c-order/issues).
+
+---
+
+W3C® is a trademark held by, and registered in numerous countries by, the World Wide Web Consortium. W3C didn't make this package and doesn't endorse it.
