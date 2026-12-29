@@ -1,4 +1,11 @@
-# Stylelint Config - W3C Order
+<!-- markdownlint-disable MD033 MD041 -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/images/logos/stylelint-config-w3c-order-horizontal-reversed.svg" />
+    <img src="assets/images/logos/stylelint-config-w3c-order-horizontal-positive.svg" alt="Stylelint Config W3C Order" height="64" />
+  </picture>
+</p>
+<!-- markdownlint-enable MD033 MD041 -->
 
 [![npm](https://img.shields.io/npm/v/@cassidydc/stylelint-config-w3c-order)](https://www.npmjs.com/package/@cassidydc/stylelint-config-w3c-order)
 
