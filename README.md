@@ -27,4 +27,4 @@ If you come across any issues, please report them on [GitHub](https://github.com
 
 ---
 
-W3C® is a trademark held by, and registered in numerous countries by, the World Wide Web Consortium. W3C didn't make this package and doesn't endorse it.
+W3C® is a trademark held by, and registered in numerous countries by, the World Wide Web Consortium. This package is an independent project, not affiliated with or endorsed by W3C.
